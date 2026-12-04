@@ -1,0 +1,18 @@
+package com.jdbc;
+
+import javax.sql.DataSource;
+
+import com.mysql.cj.jdbc.MysqlDataSource;
+
+public class JdbcWithDataSource {
+
+	public static void main(String[] args) {
+
+		String url="jdbc:mysql://localhost:3306/jdbcapp";
+		String username="root";
+		String password="root";
+		
+		DataSource ds = new MysqlDataSource();
+	}
+
+}

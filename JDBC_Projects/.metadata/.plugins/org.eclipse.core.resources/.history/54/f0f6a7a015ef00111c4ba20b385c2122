@@ -1,0 +1,19 @@
+package com.jdbc;
+
+import com.zaxxer.hikari.HikariConfig;
+
+public class JdbcHikariCP {
+
+	public static void main(String[] args) {
+
+		String url="jdbc:mysql://localhost:3306/jdbcapp";
+		String username="root";
+		String password="root";
+		
+		HikariConfig cp = new HikariConfig();
+		cp.setJdbcUrl(url);
+		cp.setUsername(username);
+		cp.setPassword(password);
+	}
+
+}

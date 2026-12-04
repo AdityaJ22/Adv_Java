@@ -1,0 +1,42 @@
+package com.jdbc;
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.SQLException;
+import java.sql.Statement;
+
+import com.mysql.jdbc.Driver;
+
+public class JdbcSelectQuery {
+
+	//CRUD
+	public static void main(String[] args) {
+		
+		
+		try {
+			//step1:load & register driver
+			Driver driver = new Driver();
+			DriverManager.registerDriver(driver);
+			
+			//step2:get connection
+			String url="jdbc:mysql://localhost:3306/jdbcapp";
+			String username="root";
+			String password="root";
+			
+			Connection con=DriverManager.getConnection(url, username, password);
+			
+			//Step3:create statement object
+			Statement st = con.createStatement();
+			
+			//step4:send & execute query
+			
+			
+			
+		} catch (SQLException e) {
+			System.out.println("Error In SQL Driver: "+e.getMessage());
+		}
+		
+		
+	}
+
+}

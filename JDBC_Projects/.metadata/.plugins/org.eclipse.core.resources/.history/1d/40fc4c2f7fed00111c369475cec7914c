@@ -1,0 +1,16 @@
+package com.jdbc;
+
+import com.mysql.jdbc.Driver;
+
+public class JdbcSelectQuery {
+
+	//CRUD
+	public static void main(String[] args) {
+		
+		//step1:
+		Driver driver = new Driver();
+		
+		
+	}
+
+}

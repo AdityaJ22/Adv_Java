@@ -1,0 +1,28 @@
+package com.jdbc;
+
+import java.util.Scanner;
+
+public class JdbcInserUserInput {
+
+	public static void main(String[] args) {
+		
+		Scanner sc = new Scanner(System.in);
+		
+		System.out.println("Enter a Student ID");
+		int sId = sc.nextInt();
+		
+		System.out.println("Enter a Student Name");
+		String sName = sc.next();
+		
+		System.out.println("Enter a Student Address");
+		String sAddress = sc.next();
+		
+		System.out.println("Enter a Student Marks");
+		float sMarks = sc.nextFloat();
+		
+		
+		
+
+	}
+
+}

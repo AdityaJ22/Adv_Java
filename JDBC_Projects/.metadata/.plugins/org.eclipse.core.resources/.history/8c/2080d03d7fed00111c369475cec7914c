@@ -1,0 +1,22 @@
+package com.jdbc;
+
+import java.sql.SQLException;
+
+import com.mysql.jdbc.Driver;
+
+public class JdbcSelectQuery {
+
+	//CRUD
+	public static void main(String[] args) {
+		
+		//step1:
+		try {
+			Driver driver = new Driver();
+		} catch (SQLException e) {
+			System.out.println("Error In SQL Driver: "+e.printStackTrace());
+		}
+		
+		
+	}
+
+}
