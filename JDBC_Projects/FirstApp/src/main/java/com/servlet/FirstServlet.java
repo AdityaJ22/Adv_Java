@@ -1,6 +1,7 @@
 package com.servlet;
 
 import java.io.IOException;
+import java.io.PrintWriter;
 
 import javax.servlet.Servlet;
 import javax.servlet.ServletConfig;
@@ -9,6 +10,14 @@ import javax.servlet.ServletRequest;
 import javax.servlet.ServletResponse;
 
 public class FirstServlet implements Servlet {
+	
+	static {
+		System.out.println("FirstServlet.Static Block");
+	}
+	
+	public FirstServlet() {
+		System.out.println("FirstServlet.FirstServlet()");
+	}
 
 	@Override
 	public void destroy() {
@@ -37,6 +46,16 @@ public class FirstServlet implements Servlet {
 	@Override
 	public void service(ServletRequest req, ServletResponse res) throws ServletException, IOException {
 		System.out.println("FirstServlet.service()");
+		
+		res.setContentType("text/html");
+		
+		PrintWriter pw = res.getWriter();
+		
+		pw.print("<h1>Hi User</h1>");
+		
+		pw.close();
+		
+		
 		
 	}
 	

@@ -4,6 +4,7 @@
 	<servlet>
 		<servlet-name>Test</servlet-name>
 		<servlet-class>com.servlet.FirstServlet</servlet-class>
+		<load-on-startup>1</load-on-startup>
 	</servlet>
 	
 	<servlet-mapping>
