@@ -18,9 +18,11 @@ public class SecondServlet extends HttpServlet {
 	public void doGet(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
 		System.out.println("SendServlet");
 		
+		Object name=request.getAttribute("name");
+		
 		response.setContentType("text/html");
 		PrintWriter pw = response.getWriter();
-		pw.print("<h2>Second Servlet</h2>");
+		pw.print("<h2>Second Servlet"+name+"</h2>");
 	}
 
 }

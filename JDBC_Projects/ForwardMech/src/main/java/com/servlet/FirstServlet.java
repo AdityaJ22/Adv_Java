@@ -21,8 +21,12 @@ public class FirstServlet extends HttpServlet {
 		PrintWriter pw = response.getWriter();
 		pw.print("<h2>First Servlet</h2>");
 		
+		request.setAttribute("name","Test");
+		
 		RequestDispatcher rd = request.getRequestDispatcher("/second");
 		rd.forward(request, response);
+		System.out.println("FirstServlet.doGet()");
+		pw.print("<h2>First Servlet</h2>");
 		pw.close();
 		
 		
