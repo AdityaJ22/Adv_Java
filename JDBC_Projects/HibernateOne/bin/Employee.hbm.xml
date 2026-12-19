@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC 
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://www.hibernate.org/dtd/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+    
+    <!-- Maps the Java class to the MySQL table 'employee' -->
+    <class name="com.hibernate.model.Employee" table="employee">
+        
+        <!-- Primary Key Mapping -->
+        <id name="empId" type="java.lang.Integer" column="empid">
+            <!-- 'native' enables auto-increment behavior in MySQL -->
+            <generator class="assigned"/>
+        </id>
+        
+        <!-- Persistent Properties Mapping -->
+        <property name="empName" type="java.lang.String">
+            <column name="empname" length="100"/>
+        </property>
+        
+        
+    </class>
+    
+</hibernate-mapping>
