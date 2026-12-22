@@ -2,14 +2,20 @@ package com.crud.model;
 
 import javax.persistence.Column;
 import javax.persistence.Entity;
+import javax.persistence.GeneratedValue;
 import javax.persistence.Id;
 import javax.persistence.Table;
+
+import org.hibernate.annotations.GenericGenerator;
+
 
 @Entity
 @Table(name="user")
 public class User {
 	
 	@Id
+	@GenericGenerator(name="gen1",strategy = "identity")
+	@GeneratedValue(generator = "gen1")
 	@Column(name="uid")
 	private Integer uId;
 	@Column(name="uname")
@@ -25,6 +31,11 @@ public class User {
 	
 	public User(Integer uId, String uName, String uEmail) {
 		this.uId = uId;
+		this.uName = uName;
+		this.uEmail = uEmail;
+	}
+	public User( String uName, String uEmail) {
+		
 		this.uName = uName;
 		this.uEmail = uEmail;
 	}

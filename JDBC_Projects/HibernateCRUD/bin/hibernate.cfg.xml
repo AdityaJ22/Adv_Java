@@ -22,6 +22,7 @@
         <property name="hbm2ddl.auto">update</property>
 
         
-         <mapping class="com.crud.model.User"/>
+         <!-- <mapping class="com.crud.model.User"/> --> 
+         <mapping class="com.crud.model.CallerTune"/>
     </session-factory>
 </hibernate-configuration>

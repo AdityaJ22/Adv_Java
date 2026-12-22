@@ -26,7 +26,7 @@ public class InsertUser {
 			
 			transaction = session.beginTransaction();
 			
-			User user = new User(1, "Test", "test@gmail.com");
+			User user = new User( "Test5", "test5@gmail.com");
 			
 			Object uid=session.save(user);
 			//session.persist(user);
