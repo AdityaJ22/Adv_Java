@@ -1,5 +1,7 @@
 package com.crud.model;
 
+import java.time.LocalDateTime;
+
 import javax.persistence.Column;
 import javax.persistence.Entity;
 import javax.persistence.GeneratedValue;
@@ -7,6 +9,9 @@ import javax.persistence.GenerationType;
 import javax.persistence.Id;
 import javax.persistence.Table;
 import javax.persistence.Version;
+
+import org.hibernate.annotations.CreationTimestamp;
+import org.hibernate.annotations.UpdateTimestamp;
 
 @Entity
 @Table(name="callertune")
@@ -20,6 +25,12 @@ public class CallerTune {
 	String cName;
 	@Version
 	Integer updateCount;
+	
+	//timestamp-1.creationtimestamp ,2.updationtimestamp
+	@CreationTimestamp
+	private LocalDateTime creationinfo;
+	@UpdateTimestamp
+	private LocalDateTime updationinfo;
 	
 	
 	
@@ -61,10 +72,29 @@ public class CallerTune {
 		this.updateCount = updateCount;
 	}
 
+	public LocalDateTime getCreationinfo() {
+		return creationinfo;
+	}
+
+	public void setCreationinfo(LocalDateTime creationinfo) {
+		this.creationinfo = creationinfo;
+	}
+
+	public LocalDateTime getUpdationinfo() {
+		return updationinfo;
+	}
+
+	public void setUpdationinfo(LocalDateTime updationinfo) {
+		this.updationinfo = updationinfo;
+	}
+
 	@Override
 	public String toString() {
-		return "CallerTune [cId=" + cId + ", cName=" + cName + ", updateCount=" + updateCount + "]";
+		return "CallerTune [cId=" + cId + ", cName=" + cName + ", updateCount=" + updateCount + ", creationinfo="
+				+ creationinfo + ", updationinfo=" + updationinfo + "]";
 	}
+
+	
 
 	
 	

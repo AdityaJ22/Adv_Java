@@ -18,7 +18,7 @@ public class CallerTuneUpdate {
 			{
 				transaction =  session.beginTransaction();
 				CallerTune tune = session.get(CallerTune.class, 3);
-				tune.setcName("Demo");
+				tune.setcName("CallerTune3");
 				session.saveOrUpdate(tune);
 				//session.update(user);
 				transaction.commit();

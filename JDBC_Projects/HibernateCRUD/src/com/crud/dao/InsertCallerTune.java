@@ -6,7 +6,7 @@ import org.hibernate.Transaction;
 import org.hibernate.cfg.Configuration;
 
 import com.crud.model.CallerTune;
-import com.crud.model.User;
+
 
 public class InsertCallerTune {
 
@@ -28,7 +28,7 @@ public class InsertCallerTune {
 			
 			transaction = session.beginTransaction();
 			
-			CallerTune tune = new CallerTune("Test");
+			CallerTune tune = new CallerTune("CallerTune1");
 			
 			Object uid=session.save(tune);
 			//session.persist(user);
