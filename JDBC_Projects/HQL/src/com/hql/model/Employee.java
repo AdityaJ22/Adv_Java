@@ -4,10 +4,12 @@ import javax.persistence.Entity;
 import javax.persistence.GeneratedValue;
 import javax.persistence.GenerationType;
 import javax.persistence.Id;
+import javax.persistence.NamedNativeQuery;
 import javax.persistence.Table;
 
 @Entity
 @Table(name = "employee")
+@NamedNativeQuery(name="select_employee",query="select * from EMPLOYEE where empid=:id")
 public class Employee {
 	
 	@Id
@@ -22,16 +24,16 @@ public class Employee {
 	{
 		
 	}
-	public Employee(String empname)
-	{
-		this.empname=empname;
-		
-	}
-	
-	public Employee(String empname, Double empsalary) {
-		this.empname = empname;
-		this.empsalary = empsalary;
-	}
+//	public Employee(String empname)
+//	{
+//		this.empname=empname;
+//		
+//	}
+//	
+//	public Employee(String empname, Double empsalary) {
+//		this.empname = empname;
+//		this.empsalary = empsalary;
+//	}
 	public Integer getEmpid() {
 		return empid;
 	}

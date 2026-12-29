@@ -17,15 +17,15 @@ public class SeelctCustomColumn {
 		
 		try
 		{
-			Query<Object[]>query=session.createQuery("SELECT empid,empname FROM com.hql.model.Employee WHERE empid=:id");
+			Query<Employee>query=session.createQuery("SELECT empname FROM com.hql.model.Employee WHERE empid=:id");
 			query.setParameter("id", 1);
-			Optional<Object[]>optional=query.uniqueResultOptional();
+			Optional<Employee>optional=query.uniqueResultOptional();
 			
 			if(optional.isPresent())
 			{
 				
-				Object[] obj=optional.get();
-				System.out.println(obj[0]+" "+obj[1]);
+				//Object[] obj=optional.get();
+				System.out.println(optional.get());
 			}
 			else
 			{

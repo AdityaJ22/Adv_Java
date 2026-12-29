@@ -27,7 +27,9 @@ public class InsertEmployee {
 			
 			transaction = session.beginTransaction();
 			
-			Employee employee = new Employee("Test", 20000.00);
+			Employee employee = new Employee();
+			employee.setEmpname("Test");
+			employee.setEmpsalary(10000.00);
 			
 			Object uid=session.save(employee);
 			//session.persist(user);
