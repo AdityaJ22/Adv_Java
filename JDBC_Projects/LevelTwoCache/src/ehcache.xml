@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ehcache xmlns:xsi="http://w3.org"
+         xsi:noNamespaceSchemaLocation="http://ehcache.org"
+         updateCheck="false">
+
+    <!-- Directory where overflowed cache data is written to disk -->
+    <diskStore path="java.io.tmpdir/ehcache"/>
+
+    <!-- Default cache configuration applied to entities without a specific <cache> block -->
+    <defaultCache
+            maxEntriesLocalHeap="1000"
+            eternal="false"
+            timeToIdleSeconds="300"
+            timeToLiveSeconds="600"
+            overflowToDisk="true">
+        
+    </defaultCache>
+
+
+
+</ehcache>
